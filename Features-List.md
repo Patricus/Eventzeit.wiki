@@ -1,4 +1,5 @@
-# MapMyRun - User Stories
+# MapMyRoute
+
 ## Login and Signup /  Demo User
 ### Create
 - Anyone not logged in can create a user by signing up
