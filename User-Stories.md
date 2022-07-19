@@ -1,4 +1,4 @@
-# MapMyRun - User Stories# User Stories 
+# MapMyRun - User Stories
 
 ## Users
 
