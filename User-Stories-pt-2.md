@@ -24,5 +24,5 @@ Acceptance Criteria:
 * As a registered and authorized user, I want to be able to log out of my account so my data would not be breached by unauthorized users.
 
 Acceptance Criteria:
-* The user clicks a button to allow themselves to be logged out of their MapMyRuns account.
+* The user clicks a button to allow themselves to be logged out of their MapMyRun account.
 * The user is prompted to log out of their account and be redirected to the home page.
