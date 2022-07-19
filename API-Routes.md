@@ -7,8 +7,8 @@
 - Method: "DELETE"
 
 ## Update password
--Route: "/api/password
--Method: "PUT"
+- Route: "/api/password
+- Method: "PUT"
 
 ## Send Friend Request
 - Route: "/api/friends"
