@@ -2,7 +2,6 @@
 
 ## Users
 
-
 ### Sign Up 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
@@ -13,10 +12,10 @@ Acceptance Criteria:
 * If there is a successful sign in, the user will be redirected to their respective homepage.
 
 ### Log In
-* As a registered yet unauthorized user, I want to be able to log into my account to view routes and my completed runs.
+* As a registered yet unauthorized user, I want to be able to log into my account to view my created events and bookmarked events.
 
 Acceptance Criteria:
-* The user is prompted to input their username and password to access their routes and completed runs.
+* The user is prompted to input their username and password to access their created events and bookmarked events.
 * The user can choose to not log in by clicking the cancel button.
 * The user can click the sign up button if they do not already have an account.
 
@@ -24,55 +23,50 @@ Acceptance Criteria:
 * As a registered and authorized user, I want to be able to log out of my account so my data would not be breached by unauthorized users.
 
 Acceptance Criteria:
-* The user clicks a button to allow themselves to be logged out of their MapMyRun account.
+* The user clicks a button to allow themselves to be logged out of their EventBrite account.
 * The user is prompted to log out of their account and be redirected to the home page.
 
-## Routes
+## Events
 
-* As a user I want to be able to create routes using by placing pins on a map
-* As a user I want to be able to save routes that I enjoyed for future reference
-
-Acceptance Criteria:
-* Whilst on a route creation page, the user is shown a map and is prompted to click on a minimum of two coordinates to create a route on the map.
-* A user can name the route and save it for future reference
-
-## Friending
-
-* As a user, I want to be able to send a friend request to other users
-* I want to be able to see friend requests sent to me and accept or deny said requests
+* As a user I want to be able to create events that others can go to.
 
 Acceptance Criteria:
-* Whilst on another user's dashboard, a user can request to friend said user by clicking a request button
-* Whilst on their own profile, a user can view any requests sent to them and respond to them respectively
+* Whilst on an event creation page, the user is prompted with a form to complete with event information.
+* If the form requirements are met, the event will be published onto the site for others to see.
 
-## Comments
+## Registration/Tickets
 
-* As a user, I want to be able to post comments on any route to provide insight on routes or ask questions to the creator
-
-Acceptance Criteria:
-* Whilst on a page referencing a manga, the user clicks on a button which displays a hidden form to create comments.
-* The user then is able to fill out the form and click a submit button.
-* If the form requirements are met, the comment will be posted onto the page.
-
-## Dashboard
-
-* As a user, I want to have a dashboard that displays completed runs/routes so that my friends can interact with my routes and vice versa
+* As a user I want to be able to buy tickets to events so that I can attend events.
 
 Acceptance Criteria:
-* Whilst on a friended user's page, a user can see their completed runs listed on their profile via a dashboard
+* Whilst perusing through events, a user can click on an event which takes them to an event detail page where they are then presented with a form through which they can buy tickets.
+* If the form requirements are met, they will receive a ticket to an event.
 
-## Cheers
+## Categories
 
-* As a user, I want to be able to react to any given route with cheers to provide motivation for the creator of the route or congratulate them on finishing said route
-
-Acceptance Criteria:
-* Whilst looking at a specific route, a user is shown a button and can click it to add a cheer react to the route and can promptly remove any cheer by clicking the cheer button once more
-
-## Goals
-
-* As a user, I want to be able to create running goals and then mark them as completed once completed
+* As a user, I want to be able to set a category to an event on the event creation page so that people can come across my event when searching for similar events.
 
 Acceptance Criteria:
-* Whilst on their profile, a user can click a button that takes them to their list of goals
-* A user will then be presented with a button that they can click to create a new goal
-* A user's goals will be listed with their completion status side by side and they can update the completion status
+* Whilst on the event creation page, the user will be given a dropdown which will list all categories that they can choose from to assign to their event.
+* A user can click on a specific category to search for all of the events assigned that same category.
+
+## Bookmark Events
+
+* As a user I want to be able to save events for future reference.
+
+Acceptance Criteria:
+* Whilst perusing through events, a user is presented with a button .
+
+## Google Maps Integration
+
+* As a user, I want to be able to see the location of the concert so that I feel comfortable with the area before I head to the venue.
+
+Acceptance Criteria:
+* Whilst looking at a specific event, a user will be presented with the location of the event via google maps as well as a street view of the venue. Furthermore, they will be given the option to get directions to the venue.
+
+## Search
+
+* As a user, I want to be able to search for events so that I can find events I want to go to.
+
+Acceptance Criteria:
+* Whilst on the home page, a user is shown a search bar which they can type searches for events.
