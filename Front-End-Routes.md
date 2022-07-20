@@ -2,21 +2,29 @@
 - Route "/"
 - Method "GET"
 
-## Routes
-- Route "/routes"
-- Method "GET" and "POST"
+## Events
+- Route "/events"
+- Method "GET"
 
-## Dashboard
+## User Dashboard
 - Route "/my_dashboard"
 - Method "GET"
 
-## Individual Route Details
-- Route "/routes/:id"
+## Individual Event Details
+- Route "/events/:id"
 - Method "GET" and "POST"
 
-## Edit A Route - Form
-- Route "/routes/:id/edit"
+## Edit A Event - Form
+- Route "/events/:id/edit"
 - Method "GET"
+
+## Buy Tickets - Form
+- Route "/events/:id/tickets"
+- Method "GET"
+
+## Buy Tickets
+- Route "/tickets"
+- Method "POST"
 
 ## Custom 404 Page
 - Route "/page_not_found"
