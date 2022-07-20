@@ -4,7 +4,7 @@
 
 ## Log out
 - Route: "/api/user"
-- Method: "DELETE"
+- Method: "GET"
 
 ## Update password
 - Route: "/api/user"
