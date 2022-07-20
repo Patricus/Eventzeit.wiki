@@ -10,46 +10,14 @@
 - Route: "/api/password
 - Method: "PUT"
 
-## Send Friend Request
-- Route: "/api/friends"
+## Add Bookmark
+- Route: "/api/bookmark"
 - Method: "POST"
 
-## Accept Friend Request
-- Route: "/api/friends"
-- Method: "PUT"
-
-## Decline Friend Request
-- Route: "/api/friends"
+## Delete Bookmark
+- Route: "/api/bookmark"
 - Method: "DELETE"
 
-## Update Comment
-- Route: "/api/comments"
-- Method: "PUT"
-
-## Cheer
-- Route: "/api/cheers"
-- Method: "POST"
-
-## Cheer
-- Route: "/api/cheers"
-- Method: "DELETE"
-
-## Submit Search
+## Search
 - Route: "/api/search"
 - Method: "POST"
-
-## Update Search
-- Route: "/api/search"
-- Method: "PUT"
-
-## Create Goal
-- Route: "/api/goal"
-- Method: "POST"
-
-## Update Goal
-- Route: "/api/goal"
-- Method: "PUT"
-
-## Delete Goal
-- Route: "/api/goal"
-- Method: "DELETE"
