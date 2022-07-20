@@ -5,6 +5,10 @@
       * favicon.ico  
     * src
       * Components
+        * Global
+          * Forms
+          * Pages
+          * Elements
         * "feature"
           * Forms
           * Pages
