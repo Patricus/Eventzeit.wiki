@@ -1,4 +1,4 @@
-# MapMyRoute
+# Eventbrite
 
 ## Login and Signup /  Demo User
 ### Create
@@ -9,42 +9,40 @@
 - Logged in users can change their password
 ### Delete
 - Logged in users can delete their own account
-## Making running routes using map
+## Events
 ### Create
-- Logged in users can create a route to run
+- Logged in users can create an event
 ### Read
-- Anyone can see runs in an area
+- Anyone can see events in an area
 ### Update
-- Logged in users can update and complete the runs they have created
+- Logged in users can update events they have created
 ### Delete
-- Logged in users can delete the runs they have created
-## Friending
+- Logged in users can delete the events they have created
+## Registration / Tickets
 ### Create
-- Logged in users can send requests or accept incoming requests from / to other logged in users
+- Logged in users can 'buy' tickets to an event
 ### Read
-- Logged in users can see all of their friends
+- Logged in users can see all of their tickets and the associated events
 ### Delete
-- Logged in users can remove friends
-## Comments on runs
+- Logged in users can remove/'sell' a ticket
+## Categories
+### Read
+- Anyone can read a list of categories
+## Bookmark events
 ### Create
-- Logged in users can comment on runs
+- Logged in users can bookmark events
 ### Read
-- Anyone can read comments on runs
-### Update
-- Logged in users can update the comments they have created
+- Logged in users can read bookmarked events
 ### Delete
-- Logged in users can delete the comments they have created
-## Dashboard that tracks completed runs
-### Read
-- Logged in users can read completed runs
-## Bonus: cheers for friends
+- logged in users can remove bookmarks on events
+## Bonus: Google Maps integration
 ### Create
-- Logged in users can 'like' an other users route
+- Logged in users can link an address/coordinates to their events on the map
 ### Read
-- Anyone can see the amount of cheers a route has
+- Anyone can see the event address/coordinates on the map
 ### Delete
-- Logged in users that have cheered a route can delete that cheer
-## Bonus: Search for runs by location
+- Logged in users that have linked an address/coordinates to an event they have created can remove them
+## Bonus: Search
 ### Create
 - Anyone can create a search
 ### Read
@@ -53,15 +51,3 @@
 - Anyone can change their search
 ### Delete
 - Anyone can cancel their search
-## Bonus: goals
-### Create
-- Logged in users can create goals
-### Read
-- Logged in users can see their goals
-### Update
-- Logged in users can change their goals
-### Delete
-- Logged in users can delete a goal
-## Bonus: Calculate calories burned
-### Read
-- Logged in users can see the calories they have burned for each run
