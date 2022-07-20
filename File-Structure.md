@@ -1,3 +1,0 @@
-  * App  
-    * src
-      * Components

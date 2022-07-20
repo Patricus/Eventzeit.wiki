@@ -1,0 +1,12 @@
+* Frontend
+  * App
+    * Public
+      * images
+      * favicon.ico  
+    * src
+      * Components
+        * "feature"
+          * Forms
+          * Pages
+          * Elements
+  * Package-lock.json
