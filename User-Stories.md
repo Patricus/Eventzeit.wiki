@@ -1,4 +1,4 @@
-# MapMyRun - User Stories
+# EventBrite - User Stories
 
 ## Users
 
