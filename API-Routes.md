@@ -1,14 +1,18 @@
 ## Log in
-- Route: "/api/login"
+- Route: "/api/user"
 - Method: "POST"
 
 ## Log out
-- Route: "/api/login"
+- Route: "/api/user"
 - Method: "DELETE"
 
 ## Update password
-- Route: "/api/password
+- Route: "/api/user"
 - Method: "PUT"
+
+## Delete Account
+- Route: "/api/user"
+- Method: "DELETE"
 
 ## Add Bookmark
 - Route: "/api/bookmark"
