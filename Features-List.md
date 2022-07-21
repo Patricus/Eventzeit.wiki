@@ -34,6 +34,8 @@ OR
 ## Categories
 ### Read
 - Anyone can read a list of categories
+### Update
+- Anyone will have the ability to add or remove events from particular category
 ## Bookmark events
 ### Create
 - Logged in users can bookmark events
