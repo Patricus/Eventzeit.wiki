@@ -23,6 +23,10 @@
 - Logged in users can 'buy' tickets to an event
 ### Read
 - Logged in users can see all of their tickets and the associated events
+### Update
+- Logged in users can update the ticket attendee name
+OR
+- Logged in users can transfer/sell ticket to another user
 ### Delete
 - Logged in users can remove/'sell' a ticket
 ## Categories
