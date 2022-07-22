@@ -1,4 +1,4 @@
-# EventBrite - User Stories
+# Eventzeit - User Stories
 
 ## Users
 
