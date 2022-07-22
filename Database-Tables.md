@@ -12,12 +12,12 @@
 | :-----:           | :-----:   | :-------:   |   :------:  |   :-----:   |
 | id                |  False    |    int      |  PK(SERIAL) |    N/A      |
 | user_id           | False     |    int      | FK(user.id) |    NO       |
-| category_id       | False     | string(255) |     N/A     |    NO       |
+| category          | False     | string(255) |     N/A     |    NO       |
 | name              |  False    | string(100) |     N/A     |     NO      | 
 | event_image_url   |   False   | string(255) |     N/A     |     YES     |
 | date              |   False   |  datetime   |     N/A     |      NO     | 
 | description       |  True     |   text      |     N/A     |      NO     |
-| admission_price   |  False    |    float    |     N/A     |     NO      |   
+|      price        |  False    |    float    |     N/A     |     NO      |   
 | max_occupancy     |  False    |    int      |     N/A     |     NO      |
 | tickets_available |   True    |     int     |     N/A     |     YES     | 
 | street_address    |  False    | string(255) |    N/A      |    NO       |
