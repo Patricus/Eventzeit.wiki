@@ -1,18 +1,22 @@
-## Log in
+## Log In
 - Route: "/api/user"
 - Method: "POST"
 
-## Log out
+## Log Out
 - Route: "/api/user"
 - Method: "GET"
 
-## Update password
+## Update Password
 - Route: "/api/user"
 - Method: "PUT"
 
 ## Delete Account
 - Route: "/api/user"
 - Method: "DELETE"
+
+## Update Ticket
+- Route: "/api/ticket"
+- Method: "PUT"
 
 ## Add Bookmark
 - Route: "/api/bookmark"
