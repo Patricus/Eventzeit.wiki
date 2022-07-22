@@ -1,1 +1,1 @@
-Welcome to the MapMyRun-Clone wiki!
+Welcome to the Eventzeit wiki!
