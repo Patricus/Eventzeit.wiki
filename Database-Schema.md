@@ -1,2 +1,2 @@
-<img width="704" alt="Screen Shot 2022-07-22 at 9 08 39 AM" src="https://user-images.githubusercontent.com/98001418/180479925-6b46f07c-b4f3-437a-b3e4-bf9eecc67f86.png">
+<img width="523" alt="Screen Shot 2022-07-22 at 1 04 31 PM" src="https://user-images.githubusercontent.com/98001418/180519259-dca62b9e-f017-49f3-bb3f-361020d9d26b.png">
 
