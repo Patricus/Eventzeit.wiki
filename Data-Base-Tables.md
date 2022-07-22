@@ -1,17 +1,24 @@
 | Users           | Nullable? | DataType    |    Key?     | Default Val |
 | :-----:         | :-----:   | :-------:   |   :------:  |   :-----:   |
 | id              |  False    |    int      |  PK(SERIAL) |    N/A      |
-| username        | False     | string(30)  |     N/A     |    No       |
-| email           | False     | string(255) |     N/A     |    No       |      
-| avatar          | False     | string(255) |    N/A      |    Yes      |
-| hashed password | False     | string(255) |    N/A      |    No       |
+| username        | False     | string(30)  |     N/A     |    NO       |
+| email           | False     | string(255) |     N/A     |    NO       |      
+| avatar          | False     | string(255) |    N/A      |    YES      |
+| hashed password | False     | string(255) |    N/A      |    NO       |
 
 
 
-| Events          | Nullable? | DataType    |    Key?     | Default Val |
-| :-----:         | :-----:   | :-------:   |   :------:  |   :-----:   |
-| id              |  False    |    int      |  PK(SERIAL) |    N/A      |
-| user id         | False     | string(30)  |     N/A     |    No       |
-| catagory        | False     | string(255) |     N/A     |    No       |      
-| avatar          | False     | string(255) |    N/A      |    Yes      |
-| hashed password | False     | string(255) |    N/A      |    No       |
+| Events            | Nullable? | DataType    |    Key?     | Default Val |
+| :-----:           | :-----:   | :-------:   |   :------:  |   :-----:   |
+| id                |  False    |    int      |  PK(SERIAL) |    N/A      |
+| user_id           | False     |    int      | FK(user.id  |    NO       |
+| category_id       | False     | string(255) |     N/A     |    NO       |
+| name              |  False    | string(100) |     N/A     |     NO      | 
+| event_image_url   |   False   | string(255) |     N/A     |     YES     |
+| date              |   False   |  datetime   |     N/A     |      NO     | 
+| description       |  True     |   text      |     N/A     |      NO     |
+| admission_price   |  False    |    float    |     N/A     |     NO      |   
+| max_occupancy     |  False    |    int      |     N/A     |     NO      |
+| tickets_available |   True    |     int     |     N/A     |     YES     | 
+| coordinate_id     |   False   |   int       | FK(coordinates.id) |  NO  | 
+  
