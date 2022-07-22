@@ -6,13 +6,17 @@
 - Route "/events"
 - Method "GET"
 
+## Events
+- Route "/events"
+- Method "POST"
+
 ## User Dashboard
 - Route "/my_dashboard"
 - Method "GET"
 
 ## Individual Event Details
 - Route "/events/:id"
-- Method "GET" and "POST"
+- Method "GET"
 
 ## Edit A Event - Form
 - Route "/events/:id/edit"
