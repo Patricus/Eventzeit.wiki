@@ -20,7 +20,10 @@
 | admission_price   |  False    |    float    |     N/A     |     NO      |   
 | max_occupancy     |  False    |    int      |     N/A     |     NO      |
 | tickets_available |   True    |     int     |     N/A     |     YES     | 
-| coordinate_id     |   False   |   int       | FK(coordinates.id) |  NO  | 
+| street_address    |  False    | string(255) |    N/A      |    NO       |
+|   city            |   False   | string(255) |    N/A      |     NO      |
+|   state           |   False   | string(100) |    N/A      |     NO      |
+|  zip_code         |  False    |   int       |    N/A      |     NO      |
 
 
 
@@ -36,12 +39,6 @@
 | id              |  False    |    int      |  PK(SERIAL) |    N/A      |
 | type            |  False    |  String(20) |     N/A     |    No       | 
 
-
-| Coordinates     | Nullable? | DataType    |    Key?     | Default Val |
-| :-----:         | :-----:   | :-------:   |   :------:  |   :-----:   |
-| id              | False     |    int      |  PK(SERIAL) |    N/A      |
-| lat             | False     |    float    |     N/A     |    No       |
-| lng             | False     |    float    |     N/A     |    No       |   
 
 
 | Ticket          | Nullable? | DataType    |    Key?     | Default Val |
