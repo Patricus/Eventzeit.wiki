@@ -11,7 +11,7 @@
 | Events            | Nullable? | DataType    |    Key?     | Default Val |
 | :-----:           | :-----:   | :-------:   |   :------:  |   :-----:   |
 | id                |  False    |    int      |  PK(SERIAL) |    N/A      |
-| user_id           | False     |    int      | FK(user.id  |    NO       |
+| user_id           | False     |    int      | FK(user.id) |    NO       |
 | category_id       | False     | string(255) |     N/A     |    NO       |
 | name              |  False    | string(100) |     N/A     |     NO      | 
 | event_image_url   |   False   | string(255) |     N/A     |     YES     |
@@ -21,4 +21,12 @@
 | max_occupancy     |  False    |    int      |     N/A     |     NO      |
 | tickets_available |   True    |     int     |     N/A     |     YES     | 
 | coordinate_id     |   False   |   int       | FK(coordinates.id) |  NO  | 
+
+
+
+| Bookmarks       | Nullable? | DataType    |    Key?     | Default Val |
+| :-----:         | :-----:   | :-------:   |   :------:  |   :-----:   |
+| id              |  False    |    int      |  PK(SERIAL) |    N/A      |
+| user_id         | False     |    int      |     N/A     |    No       |
+| event_id        | False     |    int      |     N/A     |    No       | 
   
