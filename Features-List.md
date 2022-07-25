@@ -34,8 +34,6 @@ OR
 ## Categories
 ### Read
 - Anyone can read a list of categories
-### Update
-- Anyone will have the ability to add or remove events from particular category
 ## Bookmark events
 ### Create
 - Logged in users can bookmark events
@@ -51,11 +49,5 @@ OR
 ### Delete
 - Logged in users that have linked an address/coordinates to an event they have created can remove them
 ## Bonus: Search
-### Create
-- Anyone can create a search
-### Read
+- Filters Events by search and categories
 - Anyone can read the result of their search
-### Update
-- Anyone can change their search
-### Delete
-- Anyone can cancel their search
