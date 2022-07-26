@@ -48,6 +48,6 @@ OR
 - Anyone can see the event address/coordinates on the map
 ### Delete
 - Logged in users that have linked an address/coordinates to an event they have created can remove them
-## Bonus: Search
+##Search
 - Filters Events by search and categories
 - Anyone can read the result of their search
