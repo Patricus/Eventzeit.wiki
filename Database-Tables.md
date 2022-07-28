@@ -32,6 +32,7 @@
 | id              |  False    |    int      |  PK(SERIAL) |    N/A      |
 | user_id         | False     |    int      |     N/A     |    No       |
 | event_id        | False     |    int      |     N/A     |    No       |
+| title           | False     | String(100) |     N/A     |    No       |
 
 
 | Categories      | Nullable? | DataType    |    Key?     | Default Val |
@@ -47,6 +48,5 @@
 | event_id        |  False    |    int      |  FK(Events) |    No       |
 | user_id         |  False    |    int      |  FK(Users)  |    No       |
 | attendent_name  |  False    | string(255) |    N/A      |    No       |
-| for_sale        |  False    |  boolean    |    N/A      |  Yes(False) |
 
   
