@@ -1,31 +1,49 @@
-## Log In
-- Route: "/api/user"
+## User
+
+### Log In
+- Route: "/api/auth/login"
 - Method: "POST"
 
-## Log Out
-- Route: "/api/user"
+### Log Out
+- Route: "/api/auth/logout"
 - Method: "GET"
 
-## Update Password
-- Route: "/api/user"
+### Update User
+- Route: "/api/auth/dashboard/:user_id"
 - Method: "PUT"
 
-## Delete Account
-- Route: "/api/user"
+### Delete Account
+- Route: "/api/auth/dashboard/:user_id"
 - Method: "DELETE"
 
-## Update Ticket
-- Route: "/api/ticket"
+## Tickets
+
+### Get Users Tickets
+- Route: "/api/tickets/:id"
+- Method: "GET"
+
+### Add A Tickets
+- Route: "/api/tickets/"
+- Method: "POST"
+
+### Update Ticket
+- Route: "/api/tickets/:id"
 - Method: "PUT"
 
-## Add Bookmark
-- Route: "/api/bookmark"
-- Method: "POST"
-
-## Delete Bookmark
-- Route: "/api/bookmark"
+### Delete A Ticket
+- Route: "/api/tickets/delete/:id"
 - Method: "DELETE"
 
-## Search
-- Route: "/api/search"
+## Bookmarks
+
+### Add A Bookmark
+- Route: "/api/bookmarks/create"
 - Method: "POST"
+
+### Get User Bookmarks
+- Route: "/api/bookmarks/create"
+- Method: "GET"
+
+### Delete Bookmark
+- Route: "/api/bookmark"
+- Method: "DELETE"
