@@ -3,6 +3,7 @@ store = {
      session: {},
      events: {},
      tickets: {},
-     bookmarks: {}
+     bookmarks: {},
+     mapKeys: {}
 }
 ```
