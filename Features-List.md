@@ -1,53 +1,57 @@
 # Eventbrite
 
-## Login and Signup /  Demo User
+## Login, Signup and Demo User
 ### Create
-- Anyone not logged in can create a user by signing up
+- Anyone can create a new user account by signing in
 ### Read
-- Logged in users can check and see their logged in status
+- Users can navigate to their dashboard and view user details
 ### Update
-- Logged in users can change their password
+- Logged in users can change details about their accounts as well as their password
 ### Delete
 - Logged in users can delete their own account
+
 ## Events
 ### Create
 - Logged in users can create an event
 ### Read
-- Anyone can see events in an area
+- Anyone can see events on the events on the events page and the event that they have created on their dashboard
 ### Update
-- Logged in users can update events they have created
+- Logged in users can update events that they have created from their dashboard
 ### Delete
 - Logged in users can delete the events they have created
-## Registration / Tickets
+
+## Tickets
 ### Create
-- Logged in users can 'buy' tickets to an event
+- Logged in users can 'purchase' tickets to any event
 ### Read
-- Logged in users can see all of their tickets and the associated events
+- Logged in users can see all of their purchased tickets on their dashboard
 ### Update
 - Logged in users can update the ticket attendee name
-
-OR
-
-- Logged in users can transfer/sell ticket to another user
 ### Delete
-- Logged in users can remove/'sell' a ticket
+- Logged in users can return their tickets for an event
+
 ## Categories
 ### Read
-- Anyone can read a list of categories
+- Anyone can read a list of categories and toggle them on/off to aid in searching events
+
 ## Bookmark events
 ### Create
 - Logged in users can bookmark events
 ### Read
-- Logged in users can read bookmarked events
+- Logged in users can read their bookmarked events on their dashboard
 ### Delete
-- logged in users can remove bookmarks on events
-## Bonus: Google Maps integration
-### Create
-- Logged in users can link an address/coordinates to their events on the map
-### Read
-- Anyone can see the event address/coordinates on the map
-### Delete
-- Logged in users that have linked an address/coordinates to an event they have created can remove them
-##Search
-- Filters Events by search and categories
-- Anyone can read the result of their search
+- Logged in users can remove bookmarks on events
+
+## Google Maps Integration
+- All created or update events have an accompanying google maps display that shows the location of the event
+
+## Search/Filter/Order By
+- A user can search all events using a search bar
+- A user can filter all events by toggling specific categories on or off
+- A user can order all events by name (alphabetical) or date
+
+## AWS
+- Users have the ability to upload photos from their own computers to display as their event image
+
+## QR Codes
+- Tickets that have been purchased can be viewed on the user's dashboard where they display QR codes that link to the details page for each event
