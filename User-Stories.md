@@ -68,5 +68,9 @@ Acceptance Criteria:
 
 * As a user, I want to be able to search for events so that I can find events I want to go to.
 
+## AWS
+
+* As a user, I want to be able to upload photos from my own computer to post with my event on creation or when editing.
+
 Acceptance Criteria:
 * Whilst on the home page, a user is shown a search bar which they can type searches for events.
