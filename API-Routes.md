@@ -16,6 +16,28 @@
 - Route: "/api/auth/dashboard/:user_id"
 - Method: "DELETE"
 
+## Events
+
+## Create Event
+- Route: "/api/events/"
+- Method: "POST"
+
+## Upload Image
+- Route: "/api/images/"
+- Method: "POST"
+
+## Get Events
+- Route: "/api/events/"
+- Method: "GET"
+
+## Update Event
+- Route: "/api/events/:event_id"
+- Method: "PUT"
+
+## Delete Event
+- Route: "/api/events/:event_id"
+- Method: "DELETE"
+
 ## Tickets
 
 ### Get Users Tickets
